@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>تعلم HTML</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div>
+        <h1>تعلم HTML</h1>
+        <p>أفضل شرح — أمثلة عملية — تنفيذ مباشر لكل وسم</p>
+        <a href="#codes" class="btn">ابدأ الآن</a>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- تعريف HTML -->
+    <section>
+        <h2 class="section-title">ما هي HTML؟</h2>
+        <p>
+            HTML هي لغة بناء صفحات الويب، تستخدم لعرض العناوين والفقرات والصور والجداول والأزرار والنماذج وكل محتوى الصفحة.
+        </p>
+    </section>
+
+    <!-- الأكواد -->
+    <section id="codes">
+        <h2 class="section-title">أهم أكواد HTML مع أمثلة</h2>
+
+        <div class="code-grid">
+
+            <!-- العنوان -->
+            <div class="card">
+                <h3>&lt;h1&gt; — العنوان</h3>
+<pre>&lt;h1&gt;عنوان كبير&lt;/h1&gt;</pre>
+                <div class="result">
+                    <h1 style="margin:0;">عنوان كبير</h1>
+                </div>
+            </div>
+
+            <!-- الفقرة -->
+            <div class="card">
+                <h3>&lt;p&gt; — الفقرة</h3>
+<pre>&lt;p&gt;هذا نص تجريبي&lt;/p&gt;</pre>
+                <div class="result">
+                    <p>هذا نص تجريبي</p>
+                </div>
+            </div>
+
+            <!-- الرابط -->
+            <div class="card">
+                <h3>&lt;a&gt; — الرابط</h3>
+<pre>&lt;a href="#"&gt;اضغط هنا&lt;/a&gt;</pre>
+                <div class="result">
+                    <a href="#">اضغط هنا</a>
+                </div>
+            </div>
+
+            <!-- الصورة -->
+            <div class="card">
+                <h3>&lt;img&gt; — صورة</h3>
+<pre>&lt;img src="image.jpg" width="120"&gt;</pre>
+                <div class="result">
+                    <img src=rr.avif alt="ctl image" class="html-image">
+                </div>
+            </div>
+
+            <!-- زر -->
+            <div class="card">
+                <h3>&lt;button&gt; — زر</h3>
+<pre>&lt;button&gt;اضغط&lt;/button&gt;</pre>
+                <div class="result">
+                    <button>اضغط</button>
+                </div>
+            </div>
+
+            <!-- قائمة -->
+            <div class="card">
+                <h3>&lt;ul&gt; — قائمة</h3>
+<pre>&lt;ul&gt;
+  &lt;li&gt;أول&lt;/li&gt;
+  &lt;li&gt;ثاني&lt;/li&gt;
+&lt;/ul&gt;</pre>
+                <div class="result">
+                    <ul>
+                        <li>أول</li>
+                        <li>ثاني</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- جدول -->
+            <div class="card">
+                <h3>&lt;table&gt; — جدول</h3>
+<pre>&lt;table&gt;
+  &lt;tr&gt;&lt;th&gt;اسم&lt;/th&gt;&lt;th&gt;عمر&lt;/th&gt;&lt;/tr&gt;
+  &lt;tr&gt;&lt;td&gt;علي&lt;/td&gt;&lt;td&gt;20&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;</pre>
+                <div class="result">
+                    <table border="1" cellpadding="6">
+                        <tr><th>اسم</th><th>عمر</th></tr>
+                        <tr><td>علي</td><td>20</td></tr>
+                    </table>
+                </div>
+            </div>
+
+            <!-- تقسيم div -->
+            <div class="card">
+                <h3>&lt;div&gt; — تقسيم</h3>
+<pre>&lt;div&gt;مربع&lt;/div&gt;</pre>
+                <div class="result">
+                    <div style="background:#ddd;padding:10px;border-radius:5px;">مربع</div>
+                </div>
+            </div>
+
+            <!-- span -->
+            <div class="card">
+                <h3>&lt;span&gt; — نص صغير</h3>
+<pre>&lt;span&gt;نص&lt;/span&gt;</pre>
+                <div class="result">
+                    <span style="background:yellow;">نص</span>
+                </div>
+            </div>
+
+            <!-- فيديو -->
+            <div class="card">
+                <h3>&lt;video&gt; — فيديو</h3>
+<pre>&lt;video controls width="200"&gt;
+&lt;/video&gt;</pre>
+                <div class="result" >
+                    <video controls width="200">
+                        <source src="">
+                    </video>
+                </div>
+            </div>
+
+            <!-- صوت -->
+            <div class="card">
+                <h3>&lt;audio&gt; — صوت</h3>
+<pre>&lt;audio controls&gt;&lt;/audio&gt;</pre>
+                <div class="result">
+                    <audio controls></audio>
+                </div>
+            </div>
+
+            <!-- إدخال input -->
+            <div class="card">
+                <h3>&lt;input&gt; — إدخال</h3>
+<pre>&lt;input type="text" placeholder="اكتب هنا"&gt;</pre>
+                <div class="result">
+                    <input type="text" placeholder="اكتب هنا">
+                </div>
+            </div>
+
+            <!-- تعليق -->
+            <div class="card">
+                <h3>&lt;!-- تعليق --&gt;</h3>
+<pre>&lt;!-- هذا تعليق --&gt;</pre>
+                <div class="result">
+                    <p>لا يظهر في الصفحة (خاص بالمبرمج)</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
